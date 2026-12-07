@@ -1,0 +1,62 @@
+{
+  "widthCm": 200,
+  "heightCm": 180,
+  "depthCm": 65,
+  "bayCount": 3,
+  "material": "charcoal",
+  "clearCoat": true,
+  "bays": {
+    "bay-1": {
+      "shelfCount": 0,
+      "hasDoor": true,
+      "drawerCount": 0
+    },
+    "bay-2": {
+      "shelfCount": 3,
+      "hasDoor": false,
+      "drawerCount": 3
+    },
+    "bay-3": {
+      "shelfCount": 2,
+      "hasDoor": true,
+      "drawerCount": 0
+    },
+    "bay-4": {
+      "shelfCount": 0,
+      "hasDoor": false,
+      "drawerCount": 0
+    },
+    "bay-5": {
+      "shelfCount": 0,
+      "hasDoor": false,
+      "drawerCount": 0
+    }
+  },
+  "finishOverrides": {
+    "bay-1:door": "oak",
+    "bay-3:door": "oak",
+    "bay-2:shelf-3": "oak",
+    "bay-2:shelf-2": "oak",
+    "bay-2:shelf-1": "oak",
+    "bay-2:drawer-3": "white",
+    "bay-2:drawer-2": "taupe",
+    "bay-2:drawer": "sage",
+    "bay-2:drawer-shelf": "charcoal"
+  },
+  "name": "Example Closet",
+  "viewport": {
+    "room": true,
+    "lighting": true,
+    "shadows": true,
+    "ambientOcclusion": true,
+    "exposure": 1,
+    "keyIntensity": 2.55,
+    "fillIntensity": 0.78,
+    "environmentIntensity": 0.35,
+    "shadowIntensity": 0.75,
+    "aoIntensity": 0.7,
+    "aoRadius": 0.2,
+    "aoThickness": 0.15,
+    "aoSamples": 32
+  }
+}

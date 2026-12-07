@@ -1,0 +1,17 @@
+# Unity generates these directories locally.
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Local player builds and generated IDE files.
+/Build/
+/Builds/
+/TestBuilds/
+/.vs/
+*.csproj
+*.sln
+*.slnx

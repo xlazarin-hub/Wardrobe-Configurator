@@ -1,0 +1,52 @@
+{
+  "widthCm": 140,
+  "heightCm": 210,
+  "depthCm": 55,
+  "bayCount": 2,
+  "material": "oak",
+  "clearCoat": true,
+  "bays": {
+    "bay-1": {
+      "shelfCount": 0,
+      "hasDoor": true,
+      "drawerCount": 0
+    },
+    "bay-2": {
+      "shelfCount": 3,
+      "hasDoor": false,
+      "drawerCount": 3
+    },
+    "bay-3": {
+      "shelfCount": 0,
+      "hasDoor": false,
+      "drawerCount": 0
+    },
+    "bay-4": {
+      "shelfCount": 0,
+      "hasDoor": false,
+      "drawerCount": 0
+    },
+    "bay-5": {
+      "shelfCount": 0,
+      "hasDoor": false,
+      "drawerCount": 0
+    }
+  },
+  "finishOverrides": {},
+  "name": "Oak Closet 01",
+  "viewport": {
+    "room": true,
+    "lighting": true,
+    "shadows": true,
+    "ambientOcclusion": true,
+    "exposure": 1,
+    "keyIntensity": 2.55,
+    "fillIntensity": 0.78,
+    "environmentIntensity": 0.35,
+    "shadowIntensity": 0.75,
+    "aoIntensity": 0.7,
+    "aoRadius": 0.2,
+    "aoThickness": 0.15,
+    "aoSamples": 32
+  }
+}
