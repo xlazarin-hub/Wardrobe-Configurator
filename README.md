@@ -2,9 +2,9 @@
 
 Formify technical assignment. Configure a wardrobe in a Next.js and Three.js web app, save it, and load the same build in a Unity URP viewer. Both previews use the same panel layout and render a procedural oak material.
 
-![The same oak wardrobe in the web configurator on the left and the Unity viewer on the right](docs/web-unity-comparison.png)
+![Oak Closet 01 loaded in the web configurator on the left and the Unity viewer on the right](docs/Web_Unity_Comparison.png)
 
-The web preview is on the left and the Unity preview is on the right.
+*Oak Closet 01 loaded from the same saved build in the browser and Unity.*
 
 ## Run the web app
 
@@ -22,10 +22,27 @@ Open [localhost:3000](http://localhost:3000). If port 3000 is already in use, st
 
 ## Try the main features
 
-1. **Configure the closet.** Change its dimensions, pick a section in the diagram, and add shelves, drawers, or a door. Drag to orbit and scroll to zoom.
-2. **Try a material and open a part.** Choose **Natural oak** or a solid color. Select an individual panel, door, or drawer to apply a material override. Use the controls in **Selected part** to open or close a door or drawer. Try **Clear coat** to compare the finish.
-3. **Save and reload.** Open **Saved builds**, enter a name, and click **Save build**. Pick an entry in the same menu to reload it or try an included example.
-4. **Load the same build in Unity.** In Unity Hub, open [WardrobeConfigurator](formify-technical-assignment/unity/WardrobeConfigurator) with **Unity 6000.5.4f1**. Open [WardrobeViewer.unity](formify-technical-assignment/unity/WardrobeConfigurator/Assets/Level/Scenes/WardrobeViewer.unity) and enter Play mode. With the web server running, open **Saved builds** in the upper-right corner of the Game view and select the build you saved. Drag to orbit and scroll to zoom. Doors and drawers appear closed in the Unity viewer.
+### Configure the closet
+
+Change the dimensions, pick a section in the diagram, and add shelves, drawers, or a door. Drag to orbit and scroll to zoom.
+
+![Web editor showing an oak closet with two sections and its dimension and section controls](docs/WebEditor_01.png)
+
+### Change materials and open parts
+
+Choose **Natural oak** or a solid color. Select an individual panel, door, or drawer to override its material. Use **Selected part** to open or close the door or drawer, and **Clear coat** to compare finishes.
+
+![Web editor showing a three-section closet with an open oak door and different drawer materials](docs/WebEditor_02.png)
+
+### Save and reload a build
+
+Open **Saved builds**, enter a name, and click **Save build**. Pick an entry in the same menu to reload it or try an included example.
+
+![Saved builds menu with a name field, the Save build button, and two configurations available to load](docs/WebEditor_SavedConfigurations.png)
+
+### Load the same build in Unity
+
+In Unity Hub, open [WardrobeConfigurator](formify-technical-assignment/unity/WardrobeConfigurator) with **Unity 6000.5.4f1**. Open [WardrobeViewer.unity](formify-technical-assignment/unity/WardrobeConfigurator/Assets/Level/Scenes/WardrobeViewer.unity) and enter Play mode. With the web server running, open **Saved builds** in the upper-right corner of the Game view and select the build you saved. Drag to orbit and scroll to zoom. Doors and drawers appear closed in the Unity viewer.
 
 ## Implementation
 
