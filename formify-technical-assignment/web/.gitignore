@@ -40,6 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Saved configurations are local runtime data.
-/data/*.json
+# Ignore incomplete save files. JSON builds may be shared as examples.
 /data/.*.tmp

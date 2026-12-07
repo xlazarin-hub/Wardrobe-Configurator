@@ -21,4 +21,4 @@ To run a production build locally, run `npm run build` then `npm start`.
 - `app/components/wardrobe-preview/` contains the mesh, material, lighting, and post-processing code.
 - `app/api/configurations/` validates and stores saved builds. The default GET response serves the web app. Adding `format=unity` returns the list or the preview geometry that Unity expects.
 
-The server writes JSON files under `data/` when you save a build. A fresh checkout starts with an empty list. If you deploy the app, use a writable, persistent filesystem for this directory.
+The server writes JSON files under `data/` when you save a build. Any example builds checked into that directory appear in the saved-build list. If you deploy the app, use a writable, persistent filesystem for this directory.
