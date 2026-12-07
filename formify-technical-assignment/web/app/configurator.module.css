@@ -1,0 +1,589 @@
+.configurator {
+  --background: #151716;
+  --foreground: #efefeb;
+  --panel: #1b1e1b;
+  --accent: #a9c195;
+  color-scheme: dark;
+  width: min(100%, 1660px);
+  color: var(--foreground);
+  margin: 0 auto;
+  padding: 10px 12px 8px;
+}
+
+.actions, .viewportToggles {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 6px 10px;
+}
+
+.buildControls {
+  position: relative;
+  z-index: 2;
+}
+
+.buildOverlay {
+  position: absolute;
+  inset: calc(100% + 6px) 0 auto auto;
+  width: min(430px, calc(100vw - 40px));
+}
+
+.header h1 {
+  font-size: clamp(1.25rem, 2.6vw, 2.5rem);
+  font-weight: 700;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 7.2fr) minmax(270px, 2.8fr);
+  align-items: start;
+  gap: 8px;
+}
+
+.preview, .viewportControls {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.sceneFigure {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.scene {
+  width: 100%;
+  height: clamp(320px, 58vh, 560px);
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ece6da;
+}
+
+.sceneFigure figcaption {
+  font-size: 0.825rem;
+  color: #b9beb5;
+}
+
+.buildLibrary {
+  padding: 8px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.buildLibrary .actions {
+  margin-bottom: 10px;
+}
+
+.configurator .viewportToggles .effectButton {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 10px;
+  min-height: 36px;
+  background: #202320;
+  border-color: #ffffff30;
+  font-size: 0.91rem;
+}
+
+.effectIcon {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.toggleTrack {
+  display: inline-flex;
+  align-items: center;
+  width: 2em;
+  height: 1.08em;
+  flex: 0 0 auto;
+  padding: 0.12em;
+  border: 1px solid #ffffff24;
+  border-radius: 100px;
+  background: #353835;
+}
+
+.toggleTrack::after {
+  content: "";
+  width: 0.74em;
+  height: 0.74em;
+  border-radius: 50%;
+  background: #eeeee7;
+}
+
+button[aria-pressed="true"] .toggleTrack,
+.compactSwitch input:checked + .toggleTrack {
+  justify-content: flex-end;
+  background: #81a075;
+}
+
+.viewportToggles .settingsButton {
+  margin-inline-start: auto;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.125rem;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.renderControls {
+  display: grid;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.inspector .renderControls label {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 1fr) minmax(2.5rem, 1fr) 2.25rem;
+  align-items: center;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.renderControls input {
+  width: 100%;
+  accent-color: #579381;
+}
+
+.buildLibrary {
+  background: var(--background);
+  box-shadow: 0 12px 24px #0003;
+}
+
+.buildLibrary ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 8px;
+  max-height: 18rem;
+  overflow: auto;
+}
+
+.buildLibrary button {
+  display: grid;
+  text-align: left;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.buildLibrary span {
+  font-size: 0.8rem;
+}
+
+.inspector {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid #ffffff18;
+  border-radius: 12px;
+}
+
+.inspectorContent, .baySection {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.inspectorContent h2 {
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  font-weight: 650;
+  line-height: 1.25;
+  margin: 4px 0;
+}
+
+.baySchematic {
+  display: flex;
+  padding-top: 3px;
+}
+
+.configurator .baySchematic button {
+  display: grid;
+  grid-template-rows: auto 1.5rem;
+  justify-items: stretch;
+  flex: 1 1 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.bayDrawing {
+  width: 100%;
+  height: clamp(100px, 15vh, 160px);
+  display: block;
+  border: 1px solid #cecfcb;
+  fill: none;
+  stroke: #e1e2dc;
+  stroke-width: 1.3;
+}
+
+.bayDrawing :is(path, line, rect) {
+  vector-effect: non-scaling-stroke;
+}
+
+.baySchematic button:not(:first-child) .bayDrawing {
+  border-left: 0;
+}
+
+.baySchematic button[aria-pressed="true"] .bayDrawing {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid #a9c995;
+  outline-offset: -1px;
+  stroke: #e9f0e1;
+  background: #4a5d44;
+}
+
+.configurator .baySchematic button[aria-pressed="true"] {
+  background: transparent;
+}
+
+.inspectorContent h3 {
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.bayControls, .cabinetDimensions, .cabinetOptions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  align-items: end;
+}
+
+.settingRow {
+  display: grid;
+  gap: 3px;
+  font-size: 0.85rem;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 34px;
+  padding-left: 10px;
+  border: 1px solid #ffffff48;
+  border-radius: 7px;
+  background: #202320;
+  font-variant-numeric: tabular-nums;
+}
+
+.stepper > div {
+  display: grid;
+  align-self: stretch;
+}
+
+.configurator .stepper button {
+  display: grid;
+  place-items: center;
+  padding: 0 8px;
+  min-height: 17px;
+  border: 0;
+  background: transparent;
+}
+
+.stepUp, .stepDown {
+  border-inline: 5px solid transparent;
+  border-bottom: 5px solid #d1d3cb;
+}
+
+.stepDown {
+  transform: rotate(180deg);
+}
+
+.inspector label.compactSwitch:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  position: relative;
+  white-space: nowrap;
+}
+
+.compactSwitch input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.compactSwitch input:focus-visible + .toggleTrack {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.compactSwitch .toggleTrack {
+  align-self: center;
+  font-size: 1.12rem;
+}
+
+.partControls, .cabinetControls {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding-top: 8px;
+  border-top: 1px solid #ffffff26;
+}
+
+.cabinetDimensions input, .cabinetOptions select {
+  min-height: 34px;
+  width: 100%;
+}
+
+.cabinetOptions {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.cabinetOptions .materialPicker {
+  grid-column: 1 / -1;
+}
+
+.inspector .cabinetOptions select {
+  padding-inline: 6px;
+}
+
+.partOptions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+  align-items: end;
+}
+
+.partOptions {
+  position: relative;
+}
+
+.partOptions .materialPicker {
+  position: static;
+}
+
+.inspector .partSelection select {
+  width: 100%;
+  min-height: 32px;
+}
+
+.configurator .partAction {
+  min-height: 34px;
+  padding: 5px 8px;
+  border-color: #9bb68e;
+  border-radius: 6px;
+  background: #59704f;
+  font-weight: 650;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.materialPicker {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  font-size: 0.875rem;
+}
+
+.configurator .materialTrigger {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 4px 7px;
+  text-align: start;
+}
+
+.materialTrigger .swatch {
+  height: 21px;
+}
+
+.materialTrigger > span:nth-child(2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.downChevron {
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.swatch {
+  display: block;
+  width: 100%;
+  height: 32px;
+  border: 1px solid #ffffff25;
+  border-radius: 4px;
+}
+
+.oakSwatch {
+  background: #a1724d url("/materials/natural-oak.png") center / cover;
+}
+
+.materialPicker > div:not([hidden]) {
+  position: absolute;
+  inset: auto 0 calc(100% + 6px);
+  z-index: 3;
+}
+
+.materialOptions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  padding: 8px;
+  background: #202420;
+  border: 1px solid #ffffff38;
+  border-radius: 8px;
+  box-shadow: 0 10px 28px #0008;
+}
+
+.configurator .materialOptions button {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  font-size: 0.74rem;
+  line-height: 1.15;
+}
+
+.materialOptions .inheritFinish {
+  grid-column: 1 / -1;
+}
+
+.materialOptions .swatch {
+  height: 44px;
+}
+
+.inspector fieldset {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 8px;
+}
+
+.inspector legend {
+  padding: 0 4px;
+  font-weight: 600;
+}
+
+.inspector label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.inspector label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inspector input[type="number"], .inspector select, .actions input, .configurator button {
+  min-width: 0;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+  border-radius: 5px;
+  padding: 4px 8px;
+  background: var(--panel);
+}
+
+.configurator button:is([aria-pressed="true"], [aria-current="true"]) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 24%, var(--panel));
+}
+
+.configurator button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.configurator button:disabled {
+  opacity: 0.5;
+}
+
+.inspector p, .configurator [role="status"] {
+  font-size: 0.875rem;
+}
+
+.buildStatus {
+  height: 1.65rem;
+  align-content: center;
+  text-align: end;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (min-width: 721px) and (min-height: 580px) {
+  .configurator {
+    block-size: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .workspace {
+    flex: 1;
+    min-block-size: 0;
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .inspector {
+    block-size: 100%;
+    min-block-size: 0;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    scrollbar-color: color-mix(in srgb, currentColor 35%, transparent) transparent;
+    scrollbar-width: thin;
+  }
+
+  .preview, .sceneFigure {
+    block-size: 100%;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .sceneFigure {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+
+  .scene {
+    height: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .buildStatus {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    text-align: start;
+  }
+
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

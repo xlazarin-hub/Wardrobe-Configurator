@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4859524539157855019
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d468b943de483f641a8eb80fcd52e584, type: 3}
+  m_Name: SSCC
+  m_EditorClassIdentifier: SSCC.Universal.Runtime::ScreenSpaceCavityCurvature.Universal.SSCC
+  active: 1
+  <displayName>k__BackingField: 
+  effectIntensity:
+    <fieldHash>k__BackingField: -1605602824
+    m_OverrideState: 1
+    m_Value: 0.5
+  distanceFade:
+    <fieldHash>k__BackingField: -1366252432
+    m_OverrideState: 1
+    m_Value: 0.5
+  curvaturePixelRadius:
+    <fieldHash>k__BackingField: -1126902040
+    m_OverrideState: 0
+    m_Value: 2
+  curvatureBrights:
+    <fieldHash>k__BackingField: -887551648
+    m_OverrideState: 0
+    m_Value: 2
+  curvatureDarks:
+    <fieldHash>k__BackingField: -648201256
+    m_OverrideState: 0
+    m_Value: 3
+  cavitySamples:
+    <fieldHash>k__BackingField: 787901096
+    m_OverrideState: 0
+    m_Value: 2
+  saturateCavity:
+    <fieldHash>k__BackingField: 1027251488
+    m_OverrideState: 0
+    m_Value: 1
+  cavityRadius:
+    <fieldHash>k__BackingField: 1745302664
+    m_OverrideState: 0
+    m_Value: 0.25
+  cavityBrights:
+    <fieldHash>k__BackingField: 1984653056
+    m_OverrideState: 0
+    m_Value: 3
+  cavityDarks:
+    <fieldHash>k__BackingField: -2070963848
+    m_OverrideState: 0
+    m_Value: 2
+  cavityResolution:
+    <fieldHash>k__BackingField: -1831613456
+    m_OverrideState: 0
+    m_Value: 0
+  normalsSource:
+    <fieldHash>k__BackingField: -1592263064
+    m_OverrideState: 1
+    m_Value: 0
+  debugMode:
+    <fieldHash>k__BackingField: -1352912672
+    m_OverrideState: 0
+    m_Value: 0
+  output:
+    <fieldHash>k__BackingField: -1113562280
+    m_OverrideState: 0
+    m_Value: 0
+--- !u!114 &-4489302597968496641
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f335fb1ffd8684294ad653bf1c7564, type: 3}
+  m_Name: ColorAdjustments
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ColorAdjustments
+  active: 1
+  postExposure:
+    m_OverrideState: 1
+    m_Value: 0
+  contrast:
+    m_OverrideState: 1
+    m_Value: 8
+  colorFilter:
+    m_OverrideState: 0
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  hueShift:
+    m_OverrideState: 1
+    m_Value: 0
+  saturation:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-1761689645557280219
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97c23e3b12dc18c42a140437e53d3951, type: 3}
+  m_Name: Tonemapping
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.Tonemapping
+  active: 1
+  mode:
+    m_OverrideState: 1
+    m_Value: 0
+  neutralHDRRangeReductionMode:
+    m_OverrideState: 0
+    m_Value: 2
+  acesPreset:
+    m_OverrideState: 0
+    m_Value: 3
+  hueShiftAmount:
+    m_OverrideState: 0
+    m_Value: 0
+  detectPaperWhite:
+    m_OverrideState: 0
+    m_Value: 0
+  paperWhite:
+    m_OverrideState: 0
+    m_Value: 300
+  detectBrightnessLimits:
+    m_OverrideState: 0
+    m_Value: 1
+  minNits:
+    m_OverrideState: 0
+    m_Value: 0.005
+  maxNits:
+    m_OverrideState: 0
+    m_Value: 1000
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: WardrobeSceneVolume
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.VolumeProfile
+  components:
+  - {fileID: -1761689645557280219}
+  - {fileID: -4489302597968496641}
